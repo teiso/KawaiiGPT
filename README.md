@@ -1,6 +1,8 @@
 # KawaiiGPT
 **WormGPT kawaii version for Windows**
 
+![WormGPT](kawaii.svg)
+
 ## Features
 
 * **Unified LLM Gateway**
